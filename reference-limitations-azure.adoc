@@ -18,6 +18,7 @@ summary: これらの既知の制限は、 Microsoft Azure の Cloud Volumes ONT
 
 
 
+[[limitations-with-using-azure-vm-extensions]]
 == Azure VM拡張機能の使用に関する制限事項
 
 Cloud Volumes ONTAP は、 NetApp Consoleの管理操作に影響するため、Azure 仮想マシン (VM) 拡張機能をサポートしていません。デプロイ中、コンソールは VM への拡張機能のインストールを防止します。既存のCloud Volumes ONTAP VM に拡張機能がすでにインストールされている場合は、Microsoft Azure サポートに連絡して削除してください。ガイダンスについては、ナレッジベース（KB）の記事を参照してください。 https://kb.netapp.com/Cloud/Cloud_Volumes_ONTAP/Can_Azure_VM_Management_Extensions_be_installed_into_Cloud_Volume_ONTAP["Azure VM Management Extensions を Cloud Volume ONTAPにインストールできますか?"]
@@ -26,6 +27,7 @@ Cloud Volumes ONTAP は、 NetApp Consoleの管理操作に影響するため、
 
 
 
+[[flash-cache-limitations]]
 == Flash Cache の制限事項
 
 Cloud Volumes ONTAPでは、一部のVMタイプで_Flash Cache_としてローカルのNVMeストレージが使用されます。この制限事項に注意してください。
@@ -35,6 +37,7 @@ Cloud Volumes ONTAPでは、一部のVMタイプで_Flash Cache_としてロー�
 
 
 
+[[limitations-with-high-availability-deployments]]
 == ハイアベイラビリティ構成の制限事項
 
 ハイアベイラビリティ（HA）ペアは一部の地域ではサポートされません。
@@ -43,6 +46,7 @@ https://bluexp.netapp.com/cloud-volumes-global-regions["サポートされてい
 
 
 
+[[limitations-with-ha-deployments-in-single-availability-zones]]
 == 単一のアベイラビリティゾーンにHAを配置する場合の制限事項
 
 Cloud Volumes ONTAP 9.15.1以降では、Azureの単一アベイラビリティゾーン（AZ）にHAモードで仮想マシン（VM）インスタンスを導入できます。この機能をサポートする基準の詳細については、を参照してください https://docs.netapp.com/us-en/cloud-volumes-ontap-9151-relnotes/reference-new.html#deploy-ha-pairs-in-single-availability-zones-on-azure["Azureの単一のアベイラビリティゾーンにHAペアを導入"]。

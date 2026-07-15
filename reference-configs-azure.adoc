@@ -18,6 +18,7 @@ Azure では、いくつかの Cloud Volumes ONTAP 構成がサポートされ�
 
 
 
+[[supported-configurations-by-license]]
 == ライセンスでサポートされている構成
 
 Cloud Volumes ONTAP は、フォールトトレランスとノンストップオペレーションを実現するために、 Azure ではシングルノードシステムとして、ハイアベイラビリティ（ HA ）ペアのノードとして使用できます。
@@ -28,6 +29,7 @@ Cloud Volumes ONTAP は、クラウドプロバイダから予約済みまたは
 
 
 
+[[single-node-systems]]
 === シングルノードシステム
 
 Cloud Volumes ONTAPをAzureにシングルノードシステムとして導入する場合は、次の容量ベースまたはノードベースのライセンス構成から選択できます。
@@ -225,6 +227,7 @@ AzureでFlash Cacheを設定するには、9.13.1 GA以上のONTAPバージョ�
 ====
 
 
+[[ha-pairs]]
 === HAペア
 
 Azure で Cloud Volumes ONTAP を HA ペアとして導入する場合は、次の構成から選択できます。
@@ -497,12 +500,14 @@ Azure で Cloud Volumes ONTAP を HA ペアとして導入する場合は、次�
 ====
 
 
+[[supported-disk-sizes]]
 == サポートされるディスクサイズ
 
 Azure では、アグリゲートに同じタイプおよびサイズのディスクを 12 本まで含めることができます。
 
 
 
+[[single-node-systems]]
 === シングルノードシステム
 
 シングルノードシステムで Azure Managed Disks を使用している。次のディスクサイズがサポートされています。
@@ -545,6 +550,7 @@ Azure では、アグリゲートに同じタイプおよびサイズのディ�
 |===
 
 
+[[ha-pairs]]
 === HAペア
 
 HAペアはAzureマネージドディスクを使用します。次のディスクタイプとサイズがサポートされています。
@@ -564,6 +570,7 @@ HAペアはAzureマネージドディスクを使用します。次のディス�
 
 
 
+[[supported-regions]]
 == サポートされている地域
 
 Azureリージョンのサポートについては、を参照してください https://bluexp.netapp.com/cloud-volumes-global-regions["Cloud Volume グローバルリージョン"^]。

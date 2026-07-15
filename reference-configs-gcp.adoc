@@ -18,6 +18,7 @@ Google Cloud では、いくつかの Cloud Volumes ONTAP 構成がサポート�
 
 
 
+[[supported-configurations-by-license]]
 == ライセンスでサポートされている構成
 
 Cloud Volumes ONTAPは、シングルノードシステムとして、またフォールトトレランスとノンストップオペレーションを実現するハイアベイラビリティ（HA）ペアとしてGoogle Cloudで利用できます。
@@ -166,6 +167,7 @@ NOTE: _Flash Cache _、高書き込みモード、MTU 8、896は機能に依存�
 ====
 
 
+[[supported-disk-sizes]]
 == サポートされるディスクサイズ
 
 Google Cloud では、アグリゲートに同じタイプとサイズのディスクを 6 本まで含めることができます。次のディスクサイズがサポートされています。
@@ -182,6 +184,7 @@ Google Cloud では、アグリゲートに同じタイプとサイズのディ�
 
 
 
+[[supported-regions]]
 == サポートされている地域
 
 Google Cloudリージョンのサポートについては、を参照してください https://bluexp.netapp.com/cloud-volumes-global-regions["Cloud Volume グローバルリージョン"^]。

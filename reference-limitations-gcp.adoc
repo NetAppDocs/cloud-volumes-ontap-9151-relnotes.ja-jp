@@ -18,6 +18,7 @@ summary: このリリースの製品でサポートされていない、また�
 
 
 
+[[limitation-with-packet-mirroring]]
 == パケットミラーリングの制限
 
 https://cloud.google.com/vpc/docs/packet-mirroring["パケットミラーリング"^]Cloud Volumes ONTAPを導入するGoogle Cloud VPCで無効にする必要があります。
@@ -26,6 +27,7 @@ https://cloud.google.com/vpc/docs/packet-mirroring["パケットミラーリン�
 
 
 
+[[google-private-service-connect-limitations]]
 == Google Private Service Connect の制限
 
  https://cloud.google.com/vpc/docs/private-service-connect["Google Private Service Connect の略"^]Cloud Volumes ONTAPを導入するVPC内で利用する場合は、必要なにトラフィックを転送するDNSレコードを実装する必要があり https://docs.netapp.com/us-en/bluexp-setup-admin/task-quick-start-connector-google.html["BlueXP APIエンドポイント"^]ます。

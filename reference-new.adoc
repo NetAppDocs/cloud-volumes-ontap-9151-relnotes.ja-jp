@@ -20,6 +20,7 @@ NetApp Consoleの最新バージョンでは、追加の機能と拡張機能も
 
 
 
+[[9-15-1-p16-22-december-2025]]
 == 9.15.1 P16（2025年12月22日）
 
 9.15.1 P16 パッチが、すべてのクラウド プロバイダーのCloud Volumes ONTAPで利用できるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -28,6 +29,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p15-24-october-2025]]
 == 9.15.1 P15（2025年10月24日）
 
 9.15.1 P15 パッチが、すべてのクラウド プロバイダーのCloud Volumes ONTAPで利用できるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -36,6 +38,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p14-09-october-2025]]
 == 9.15.1 P14（2025年10月9日）
 
 9.15.1 P14 パッチが、すべてのクラウド プロバイダーのCloud Volumes ONTAPで利用できるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -44,6 +47,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p13-09-october-2025]]
 == 9.15.1 P13（2025年10月9日）
 
 9.15.1 P13 パッチが、すべてのクラウド プロバイダーのCloud Volumes ONTAPで利用できるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -52,6 +56,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p12-22-august-2025]]
 == 9.15.1 P12（2025年8月22日）
 
 9.15.1 P12 パッチが、すべてのクラウド プロバイダーのCloud Volumes ONTAPで利用できるようになりました。は、既存のシステムをこのパッチリリースにアップグレードするよう促すメッセージが表示されます。
@@ -60,6 +65,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p11-04-july-2025]]
 == 9.15.1 P11（2025年7月4日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P11パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -68,6 +74,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p10-29-may-2025]]
 == 9.15.1 P10（2025年5月29日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P10パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -76,6 +83,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p8-17-april-2025]]
 == 9.15.1 P8（2025年4月17日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P8パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -84,6 +92,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p7-10-march-2025]]
 == 9.15.1 P7（2025年3月10日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P7パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -92,6 +101,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p7-10-march-2025]]
 == 9.15.1 P7（2025年3月10日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P7パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -100,6 +110,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p6-20-january-2025]]
 == 9.15.1 P6（2025年1月20日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P6パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -108,6 +119,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p5-20-january-2025]]
 == 9.15.1 P5（2025年1月20日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P5パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -116,6 +128,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p4-25-november-2024]]
 == 9.15.1 P4（2024年11月25日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P4パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -124,6 +137,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p3-29-october-2024]]
 == 9.15.1 P3（2024年10月29日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P3パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -132,6 +146,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p2-14-october-2024]]
 == 9.15.1 P2（2024年10月14日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P2パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -140,6 +155,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-p1-03-september-2024]]
 == 9.15.1 P1（2024年9月3日）
 
 すべてのクラウドプロバイダのCloud Volumes ONTAPで、9.15.1 P1パッチが利用できるようになりました。BlueXPでは、既存のシステムをこのパッチリリースにアップグレードするように求められます。
@@ -148,6 +164,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-15-1-ga-22-august-2024]]
 == 9.15.1 GA（2024年8月22日）
 
 Cloud Volumes ONTAP 9.15.1のGA版提供が、AWS、Azure、Google Cloudで利用できるようになりました。GAバージョンは導入とアップグレードに使用できます。
@@ -156,6 +173,7 @@ Cloud Volumes ONTAP 9.15.1のGA版提供が、AWS、Azure、Google Cloudで利�
 
 
 
+[[support-for-premium-ssd-v2-managed-disks-in-azure]]
 === AzureでPremium SSD v2管理ディスクをサポート
 
 Azure上のCloud Volumes ONTAPシステムでPremium SSD v2管理ディスクがサポートされるようになりました。このプレミアムディスクは、Premium SSD Managed Disksと比較して、シングルノードとハイアベイラビリティ（HA）ペアの両方で低コストで高いパフォーマンスと低レイテンシを提供します。他の管理対象ディスクと同様に、最大ディスクサイズは32TiBです。Premium SSD v2管理ディスクのパフォーマンス（容量、スループット、IOPS）は、変化するパフォーマンスニーズに対応しながら、ワークロードの対費用効果を高めることができます。
@@ -164,6 +182,7 @@ https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-storage.html#az
 
 
 
+[[deploy-ha-pairs-in-single-availability-zones-in-azure]]
 === Azureの単一のアベイラビリティゾーンにHAペアを導入
 
 Cloud Volumes ONTAP 9.15.1以降では、Azureの単一アベイラビリティゾーン（AZ）にHAモードで仮想マシン（VM）インスタンスを導入できます。以前の非ゾーン展開とは異なり、Cloud Volumes ONTAP 9.15.1では、柔軟なオーケストレーションモードのMicrosoft仮想マシンスケールセットを使用して、同じAZ内に個別のフォールトドメインを含むすべてのリソースを展開し、最適な可用性を保証します。この導入モードでは、次の条件が満たされている場合、デフォルトでPremium SSD v2 Managed Disksが使用されます。
@@ -177,6 +196,7 @@ Cloud Volumes ONTAP 9.15.1以降では、Azureの単一アベイラビリティ�
 
 
 
+[[support-for-virtual-machines-scale-sets-to-unify-all-azure-ha-types]]
 === すべてのAzure HAタイプを統合するための仮想マシンスケールセットのサポート
 
 Cloud Volumes ONTAP 9.15.1は、Azure上の柔軟なオーケストレーションモードの仮想マシンスケールセットを活用して、高可用性（HA）ペア用の単一のアベイラビリティゾーンに仮想マシン（VM）インスタンスを導入します。HAモード、ページブロブ、LRS、ゾーン冗長ストレージ（ZRS）またはマルチゾーン、LRSゾーン（単一AZ）のすべてのフレーバーをカバーします。
@@ -187,6 +207,7 @@ Cloud Volumes ONTAP 9.15.1は、Azure上の柔軟なオーケストレーショ�
 
 
 
+[[support-for-flexcache-write-back]]
 === FlexCacheライトバックのサポート
 
 Cloud Volumes ONTAP 9.15.1以降では、キャッシュへの書き込み処理の代替モードとしてFlexCacheライトバックがサポートされています。
@@ -197,12 +218,14 @@ BlueXP  によるFlexCacheボリュームの管理方法については、を�
 
 
 
+[[upgrade-notes]]
 == アップグレードに関する注意事項
 
 このリリースへのアップグレードの詳細については、以下のメモをお読みください。
 
 
 
+[[how-to-upgrade]]
 === アップグレード方法
 
 Cloud Volumes ONTAP のアップグレードは、BlueXPから完了している必要があります。System Manager または CLI を使用して Cloud Volumes ONTAP をアップグレードしないでください。これを行うと、システムの安定性に影響を与える可能性
@@ -211,12 +234,14 @@ link:http://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-updating-ontap
 
 
 
+[[supported-upgrade-path]]
 === サポートされるアップグレードパス
 
 Cloud Volumes ONTAP 9.15.0および9.14.1リリースから9.15.1にアップグレードできます。BlueXPでは、対象となるCloud Volumes ONTAP システムをこのリリースにアップグレードするように求められます。
 
 
 
+[[downtime]]
 === ダウンタイム
 
 * シングルノードシステムのアップグレードでは、 I/O が中断されるまで最大 25 分間システムがオフラインになります。
@@ -225,6 +250,7 @@ Cloud Volumes ONTAP 9.15.0および9.14.1リリースから9.15.1にアップグ
 
 
 
+[[c4-m4-and-r4-instances-no-longer-supported]]
 === C4、M4、およびR4のインスタンスはサポートされなくなりました
 
 AWSでは、C4、M4、およびR4 EC2インスタンスタイプはCloud Volumes ONTAP でサポートされなくなりました。C4、M4、またはR4インスタンスタイプで実行されている既存のシステムがある場合は、C5、m5、またはr5インスタンスファミリーでインスタンスタイプに変更する必要があります。インスタンスタイプを変更するまで、このリリースにアップグレードすることはできません。
