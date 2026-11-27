@@ -20,6 +20,17 @@ NetApp Consoleの最新バージョンでは、追加の機能と拡張機能も
 
 
 
+[[9-15-1-p20hf1-2-november-2026]]
+== 9.15.1 P20HF1（2 November 2026）
+
+すべてのクラウドプロバイダーのCloud Volumes ONTAPで、9.15.1 P20HF1パッチが利用可能になりました。このパッチは、9.15.1向けのONTAPホットフィックスと互換性があります。
+
+Cloud Volumes ONTAPシステムの場合、Consoleでこのホットフィックスへのアップグレードを求められることがあります。ただし、このホットフィックスがサポートされるのは、Consoleエージェントのバージョンが4.12.0以降の場合のみです。Consoleエージェントのバージョンが4.12.0より前の場合は、プロンプトを無視してください。
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Console エージェント 4.12.0"^]
+
+
+
 [[9-15-1-p16-22-december-2025]]
 == 9.15.1 P16（2025年12月22日）
 
